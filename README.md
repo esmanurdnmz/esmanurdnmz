@@ -23,7 +23,7 @@ Senior **Software Engineering** student at Burdur Mehmet Akif Ersoy University (
 | [yolov12n-train](https://github.com/esmanurdnmz/yolov12n-train) | Object detection and tracking in video with bounding boxes and center offsets | Python, YOLOv12 |
 | [AKU_GSF_GORSEL_GRIDLEME](https://github.com/esmanurdnmz/AKU_GSF_GORSEL_GRIDLEME) | Web tool for visual-arts students: scales photos to paper size and overlays drawing grids automatically | Python, OpenCV, Streamlit |
 | [ministream-c-project](https://github.com/esmanurdnmz/ministream-c-project) | Data-stream processing project in C with tests and benchmarks | C, Make |
-| [Library-Management-System](https://github.com/esmanurdnmz/Library-Management-System) | Library management application | Java |
+| [Library-Management-System](https://github.com/esmanurdnmz/Library-Management-System) | Desktop app to add, borrow and return library books, backed by a MySQL database | Java, Swing, MySQL |
 
 ### 📫 Connect
 
