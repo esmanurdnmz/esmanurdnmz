@@ -1,4 +1,8 @@
-## Hi, I'm Esmanur 👋
+<p align="center"><img src="./header.svg" alt="Esmanur Dönmez · Engineering Diva" width="100%"/></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF5FA8&center=true&vCenter=true&width=620&lines=Embedded+Systems+%C2%B7+IoT+%C2%B7+Wireless+%F0%9F%A7%BF;ESP32+%2B+ESP-NOW+%2B+Time+Hopping+%E2%9C%A8;Looking+for+a+summer+2027+internship+in+Europe+%F0%9F%8C%8D" alt="Typing intro"/></p>
+
+## Hi, I'm Esmanur 🧿
 
 Senior **Software Engineering** student at Burdur Mehmet Akif Ersoy University (Türkiye), working at the intersection of **embedded systems, wireless communication, IoT and applied AI**.
 
